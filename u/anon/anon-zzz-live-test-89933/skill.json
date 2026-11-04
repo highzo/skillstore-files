@@ -1,0 +1,19 @@
+{
+  "anonymous": true,
+  "author": "匿名测试",
+  "category": "robot",
+  "contact": "mark@highzo.com",
+  "created_at": "2026-11-04T16:47:19+08:00",
+  "files": null,
+  "install": "",
+  "license_note": "由用户上传，版权归上传者与原权利人所有",
+  "name": "ZZZ Live Test",
+  "slug": "anon-zzz-live-test-89933",
+  "tagline": "线上匿名提交链路测试，用于验证 IP 记录",
+  "tags": [
+    "test"
+  ],
+  "what": [
+    "测试"
+  ]
+}
