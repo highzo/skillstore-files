@@ -1,0 +1,27 @@
+{
+  "anonymous": true,
+  "author": "路人甲",
+  "category": "device",
+  "contact": "mark@highzo.com",
+  "created_at": "2026-11-04T16:36:59+08:00",
+  "files": [
+    {
+      "path": "u/anon/anon-anon-test-skill-95800/anon.md",
+      "size": 50,
+      "url": "https://raw.githubusercontent.com/highzo/skillstore-files/main/u/anon/anon-anon-test-skill-95800/anon.md"
+    }
+  ],
+  "install": "",
+  "license_note": "由用户上传，版权归上传者与原权利人所有",
+  "name": "Anon Test Skill",
+  "slug": "anon-anon-test-skill-95800",
+  "tagline": "匿名提交测试：一个能自动整理剪贴板内容的技能",
+  "tags": [
+    "测试",
+    "匿名"
+  ],
+  "what": [
+    "自动整理",
+    "去重合并"
+  ]
+}
