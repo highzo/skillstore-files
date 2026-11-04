@@ -1,0 +1,26 @@
+{
+  "author": "testdev",
+  "category": "data",
+  "created_at": "2026-11-04T15:51:07+08:00",
+  "files": [
+    {
+      "path": "u/testdev/testdev-demo-upload-skill-79114/demo.md",
+      "size": 57,
+      "url": "https://raw.githubusercontent.com/highzo/skillstore-files/main/u/testdev/testdev-demo-upload-skill-79114/demo.md"
+    }
+  ],
+  "install": "npx demo-skill run",
+  "license_note": "由用户上传，版权归上传者与原权利人所有",
+  "name": "Demo Upload Skill",
+  "slug": "testdev-demo-upload-skill-79114",
+  "tagline": "用于测试上传链路的示例技能，能把网页转成结构化数据",
+  "tags": [
+    "网页抓取",
+    "数据提取"
+  ],
+  "what": [
+    "支持自然语言指令",
+    "自动翻页抓取",
+    "输出 JSON/CSV"
+  ]
+}
