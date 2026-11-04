@@ -1,0 +1,21 @@
+{
+  "anonymous": true,
+  "author": "机器人同学",
+  "category": "robot",
+  "contact": "dev@example.com",
+  "created_at": "2026-11-04T16:37:03+08:00",
+  "files": null,
+  "install": "",
+  "license_note": "由用户上传，版权归上传者与原权利人所有",
+  "name": "API Anon Skill",
+  "slug": "anon-api-anon-skill-56000",
+  "tagline": "通过开放接口匿名提交的测试技能",
+  "tags": [
+    "api",
+    "robot"
+  ],
+  "what": [
+    "能力一",
+    "能力二"
+  ]
+}
