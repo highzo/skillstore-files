@@ -1,0 +1,84 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "Akool",
+  "category": "video",
+  "channel": "web",
+  "contact": "elina@akool.com",
+  "created_at": "2026-12-27T07:41:07+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://akool.com/mcp",
+  "i18n": {
+    "zh-CN": {
+      "name": "Akool video skills (MCP)",
+      "tagline": "Let your coding agent produce avatar videos, image-to-video clips and dubbed translations through Akool",
+      "what": [
+        "Render a talking avatar video from a written script",
+        "Animate a still image into video with Seedance, Kling or Veo",
+        "Generate short clips from a text prompt",
+        "Translate a video into another language with lip sync",
+        "Connects to the hosted Akool MCP server (openapi.akool.com/mcp/v1)"
+      ],
+      "howto": "",
+      "tags": [
+        "video",
+        "generation",
+        "AI",
+        "avatar",
+        "image",
+        "to",
+        "video",
+        "video"
+      ]
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [
+    "Claude",
+    "GPT",
+    "Codex"
+  ],
+  "name": "Akool video skills (MCP)",
+  "needs_api_key": true,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "network"
+  ],
+  "pricing": "subscription",
+  "repo": "https://github.com/AKOOL-Official/skills",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "network"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-akool-video-skills-mcp-24399",
+  "tagline": "Let your coding agent produce avatar videos, image-to-video clips and dubbed translations through Akool",
+  "tags": [
+    "video",
+    "generation",
+    "AI",
+    "avatar",
+    "image",
+    "to",
+    "video",
+    "video"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "Render a talking avatar video from a written script",
+    "Animate a still image into video with Seedance, Kling or Veo",
+    "Generate short clips from a text prompt",
+    "Translate a video into another language with lip sync",
+    "Connects to the hosted Akool MCP server (openapi.akool.com/mcp/v1)"
+  ]
+}
