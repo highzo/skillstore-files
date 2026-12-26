@@ -1,0 +1,88 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "AI Video Translator Team",
+  "category": "video",
+  "channel": "web",
+  "contact": "support@aivideotranslator.io",
+  "created_at": "2026-12-26T16:49:50+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://aivideotranslator.io/",
+  "i18n": {
+    "en": {
+      "name": "AI Video Translator",
+      "tagline": "AI Video Translator for videos, MP3s \u0026 SRT/VTT files with free 60s preview.",
+      "what": [
+        "Translate MP4, MOV, WebM videos and MP3 audio files into multiple languages",
+        "Automatically generate and translate SRT and VTT subtitles",
+        "Create natural AI voiceovers and dubbing online",
+        "Export clean watermark-free MP4 videos with free 60s preview"
+      ],
+      "howto": "",
+      "tags": []
+    },
+    "zh-CN": {
+      "name": "AI Video Translator",
+      "tagline": "線上 AI 影片翻譯工具，支援多語字幕生成與自然 AI 配音",
+      "what": [
+        "支援 MP4、MOV、WebM 影片與 MP3 音訊多語言翻譯",
+        "自動生成與翻譯 SRT / VTT 字幕檔案",
+        "提供自然 AI 語音配音並匯出無浮水印 MP4",
+        "提供免費 60 秒預覽試用，無須安裝即可線上使用"
+      ],
+      "howto": "",
+      "tags": [
+        "AI",
+        "Video",
+        "Translator",
+        "Video",
+        "Dubbing",
+        "Subtitle",
+        "Translation"
+      ]
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [],
+  "name": "AI Video Translator",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "free",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-ai-video-translator-1637",
+  "tagline": "線上 AI 影片翻譯工具，支援多語字幕生成與自然 AI 配音",
+  "tags": [
+    "AI",
+    "Video",
+    "Translator",
+    "Video",
+    "Dubbing",
+    "Subtitle",
+    "Translation"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "支援 MP4、MOV、WebM 影片與 MP3 音訊多語言翻譯",
+    "自動生成與翻譯 SRT / VTT 字幕檔案",
+    "提供自然 AI 語音配音並匯出無浮水印 MP4",
+    "提供免費 60 秒預覽試用，無須安裝即可線上使用"
+  ]
+}
