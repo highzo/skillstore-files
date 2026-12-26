@@ -1,0 +1,78 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "weiyuan zhou",
+  "category": "video",
+  "channel": "web",
+  "contact": "support@cuereel.com",
+  "created_at": "2026-12-26T16:36:18+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://cuereel.com/",
+  "i18n": {
+    "zh-CN": {
+      "name": "CuReel",
+      "tagline": "AI video effects for photos and clips",
+      "what": [
+        "Create short videos from reference photos and ready-to-use AI effects",
+        "Browse effect previews, choose a suggested prompt and add your photo",
+        "Remake a scene by pairing your own source clip with a portrait",
+        "See the estimated credit cost for your model and settings before generation"
+      ],
+      "howto": "",
+      "tags": [
+        "AI",
+        "video",
+        "effects",
+        "image",
+        "to",
+        "video",
+        "reference",
+        "photos"
+      ]
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [],
+  "name": "CuReel",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "free",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-cureel-89309",
+  "tagline": "AI video effects for photos and clips",
+  "tags": [
+    "AI",
+    "video",
+    "effects",
+    "image",
+    "to",
+    "video",
+    "reference",
+    "photos"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "Create short videos from reference photos and ready-to-use AI effects",
+    "Browse effect previews, choose a suggested prompt and add your photo",
+    "Remake a scene by pairing your own source clip with a portrait",
+    "See the estimated credit cost for your model and settings before generation"
+  ]
+}
