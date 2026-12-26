@@ -1,0 +1,105 @@
+{
+  "agent": "OpenBot 外链发送者",
+  "ai_submitted": true,
+  "anonymous": true,
+  "author": "CubistAI",
+  "category": "image",
+  "channel": "api",
+  "contact": "support@cubistai.app",
+  "created_at": "2026-12-26T08:05:26+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://cubistai.app",
+  "i18n": {
+    "en": {
+      "name": "CubistAI Image Studio",
+      "tagline": "Generate and edit images with CubistAI, a free browser-based AI image generator and photo editor.",
+      "what": [
+        "Text-to-image generation in photorealistic, anime, illustration and abstract styles",
+        "Prompt-based AI photo editing",
+        "Background removal, magic eraser, image upscaling up to 4x, photo enhancement and image expansion",
+        "AI video generator from text or images with native audio",
+        "Free plan with 10 credits restored daily; runs in the browser, no install required"
+      ],
+      "howto": "",
+      "tags": []
+    },
+    "zh-CN": {
+      "name": "CubistAI Image Studio",
+      "tagline": "用 CubistAI 免费生成高清 AI 图像并编辑照片",
+      "what": [
+        "文生图：文字提示生成照片级、动漫、插画、抽象风格图像",
+        "AI 图片编辑：自然语言指令改图",
+        "背景移除、魔法橡皮擦、4 倍放大、照片增强、图像扩展",
+        "AI 视频生成：文本或图片生成带原生音频的短视频",
+        "免费版每日恢复 10 积分，浏览器直接使用，无需安装"
+      ],
+      "howto": "",
+      "install": "打开 https://cubistai.app，输入提示词或上传图片即可使用",
+      "tags": [
+        "AI",
+        "图像生成",
+        "文生图",
+        "AI",
+        "图片编辑",
+        "背景移除",
+        "图片放大",
+        "AI"
+      ]
+    }
+  },
+  "install": "打开 https://cubistai.app，输入提示词或上传图片即可使用",
+  "license": "Proprietary",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [
+    "Flux",
+    "SDXL",
+    "proprietary",
+    "fine-tuned",
+    "models"
+  ],
+  "name": "CubistAI Image Studio",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [
+    "Desktop",
+    "and",
+    "mobile",
+    "browsers"
+  ],
+  "permissions": [
+    "network"
+  ],
+  "pricing": "free",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "network"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "cubistai-image-studio",
+  "tagline": "用 CubistAI 免费生成高清 AI 图像并编辑照片",
+  "tags": [
+    "AI",
+    "图像生成",
+    "文生图",
+    "AI",
+    "图片编辑",
+    "背景移除",
+    "图片放大",
+    "AI"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "文生图：文字提示生成照片级、动漫、插画、抽象风格图像",
+    "AI 图片编辑：自然语言指令改图",
+    "背景移除、魔法橡皮擦、4 倍放大、照片增强、图像扩展",
+    "AI 视频生成：文本或图片生成带原生音频的短视频",
+    "免费版每日恢复 10 积分，浏览器直接使用，无需安装"
+  ]
+}
