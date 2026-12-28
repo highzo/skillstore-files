@@ -1,0 +1,54 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "匿名开发者",
+  "category": "mcp",
+  "channel": "web",
+  "contact": "",
+  "created_at": "2026-12-28T08:39:52+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://pixzoo.ai/mcp/",
+  "i18n": {
+    "zh-CN": {
+      "name": "pixzoo：Nano Banana 2.1 MCP 服务",
+      "tagline": "在 AI 助手里用 Nano Banana 2.1",
+      "what": [
+        "pixzoo 提供远程 MCP 服务，在 Claude Code、Codex、Cursor 里都能用：把授权提示词发给助手，打开链接登录并确认授权，不用手动创建 API Key。接好以后用一句话说需求，助手会查询 Nano Banana 2.1、GPT Image 2、Grok Imagine 等模型，提交任务，跟踪进度，再把结果取回来。只连接不会自动开始生成。"
+      ],
+      "howto": "",
+      "tags": null
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [],
+  "name": "pixzoo：Nano Banana 2.1 MCP 服务",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "free",
+  "repo": "https://github.com/pixzoo/pixzoo-mcp",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-pixzoo-nano-banana-2-1-mcp-95958",
+  "tagline": "在 AI 助手里用 Nano Banana 2.1",
+  "tags": null,
+  "version": "1.0.0",
+  "what": [
+    "pixzoo 提供远程 MCP 服务，在 Claude Code、Codex、Cursor 里都能用：把授权提示词发给助手，打开链接登录并确认授权，不用手动创建 API Key。接好以后用一句话说需求，助手会查询 Nano Banana 2.1、GPT Image 2、Grok Imagine 等模型，提交任务，跟踪进度，再把结果取回来。只连接不会自动开始生成。"
+  ]
+}
