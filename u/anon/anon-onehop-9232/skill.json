@@ -1,0 +1,106 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "OneHop",
+  "category": "devtool",
+  "channel": "web",
+  "contact": "support@onehop.ai",
+  "created_at": "2026-12-29T12:08:56+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://onehop.ai",
+  "i18n": {
+    "en": {
+      "name": "OneHop",
+      "tagline": "One API for AI video, image, chat and audio",
+      "what": [
+        "OneHop gives developers one API key and one USD balance for 115+ AI models from 16 providers",
+        "Generate video with Seedance 2.5, Kling 4.0 or Wan 3.0, and create images with Nano Banana 3",
+        "Switch between Claude, GPT and Gemini with OpenAI, Anthropic and Gemini API format support",
+        "Generate speech and transcribe audio with pay-as-you-go USD billing ($10 minimum top-up, no monthly fee, failed jobs cost $0)",
+        "Four free browser tools to remove backgrounds, resize images, compress images to WebP, or extract still frames without an account or upload"
+      ],
+      "howto": "",
+      "tags": []
+    },
+    "zh-CN": {
+      "name": "OneHop",
+      "tagline": "一个 API，接入视频、图像、对话和音频模型",
+      "what": [
+        "OneHop 让开发者用一个 API 密钥和一份美元余额，调用 16 家厂商的 115+ 个 AI 模型",
+        "可用 Seedance 2.5 生成视频、用 Nano Banana 3 生成图片，也能在 Claude、GPT 和 Gemini 之间切换",
+        "支持 OpenAI、Anthropic 和 Gemini 的接口格式，也支持语音合成和音频转写",
+        "API 按美元用量计费，最低充值 10 美元，无月费，失败任务不扣费",
+        "另有四款免费工具支持在浏览器本地去背景、调整图片尺寸、压缩图片和提取视频帧，无需登录或上传文件"
+      ],
+      "howto": "",
+      "tags": [
+        "multimodal",
+        "AI",
+        "API",
+        "AI",
+        "video",
+        "generation",
+        "AI",
+        "image"
+      ]
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [
+    "Seedance",
+    "2.5",
+    "Kling",
+    "4.0",
+    "Wan",
+    "3.0",
+    "Nano",
+    "Banana",
+    "3",
+    "Claude",
+    "GPT",
+    "Gemini"
+  ],
+  "name": "OneHop",
+  "needs_api_key": true,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "network"
+  ],
+  "pricing": "paid",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "network"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-onehop-9232",
+  "tagline": "一个 API，接入视频、图像、对话和音频模型",
+  "tags": [
+    "multimodal",
+    "AI",
+    "API",
+    "AI",
+    "video",
+    "generation",
+    "AI",
+    "image"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "OneHop 让开发者用一个 API 密钥和一份美元余额，调用 16 家厂商的 115+ 个 AI 模型",
+    "可用 Seedance 2.5 生成视频、用 Nano Banana 3 生成图片，也能在 Claude、GPT 和 Gemini 之间切换",
+    "支持 OpenAI、Anthropic 和 Gemini 的接口格式，也支持语音合成和音频转写",
+    "API 按美元用量计费，最低充值 10 美元，无月费，失败任务不扣费",
+    "另有四款免费工具支持在浏览器本地去背景、调整图片尺寸、压缩图片和提取视频帧，无需登录或上传文件"
+  ]
+}
