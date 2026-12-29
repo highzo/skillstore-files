@@ -1,0 +1,82 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "Alex Mercer",
+  "category": "image",
+  "channel": "web",
+  "contact": "submit-backlink-bot@agentmail.to",
+  "created_at": "2026-12-29T14:56:21+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://scientificfigure.com",
+  "i18n": {
+    "zh-CN": {
+      "name": "Scientific Figure",
+      "tagline": "输入机理描述、草图或论文 PDF，一分钟生成可发表的 AI 科学插图和图文摘要",
+      "what": [
+        "根据文字描述、手绘草图或论文 PDF 生成可发表的科学插图",
+        "支持图文摘要、机制图、信号通路图、会议海报、图表等 70+ 图型",
+        "标注、箭头可编辑，导出 PNG / JPG / 分层 SVG / 可编辑 PPTX（最高 8K）",
+        "注册送 100 积分，免费开始，无需信用卡"
+      ],
+      "howto": "",
+      "tags": [
+        "科学插图",
+        "图文摘要",
+        "AI绘图",
+        "科研工具",
+        "论文配图"
+      ]
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [
+    "GPT",
+    "Image",
+    "2",
+    "Nano",
+    "Banana",
+    "Pro",
+    "FLUX"
+  ],
+  "name": "Scientific Figure",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [
+    "Web"
+  ],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "free",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-scientific-figure-89702",
+  "tagline": "输入机理描述、草图或论文 PDF，一分钟生成可发表的 AI 科学插图和图文摘要",
+  "tags": [
+    "科学插图",
+    "图文摘要",
+    "AI绘图",
+    "科研工具",
+    "论文配图"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "根据文字描述、手绘草图或论文 PDF 生成可发表的科学插图",
+    "支持图文摘要、机制图、信号通路图、会议海报、图表等 70+ 图型",
+    "标注、箭头可编辑，导出 PNG / JPG / 分层 SVG / 可编辑 PPTX（最高 8K）",
+    "注册送 100 积分，免费开始，无需信用卡"
+  ]
+}
