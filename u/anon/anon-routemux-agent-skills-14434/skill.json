@@ -1,0 +1,96 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "RouteMux",
+  "category": "agent",
+  "channel": "web",
+  "contact": "support@routemux.com",
+  "created_at": "2026-12-29T18:22:50+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://routemux.com",
+  "i18n": {
+    "en": {
+      "name": "RouteMux Agent Skills",
+      "tagline": "One AI gateway for coding agents and production apps",
+      "what": [
+        "Connect Claude Code, Codex CLI, Cursor and apps to AI models through one API key",
+        "Browse 150+ models across text, images, video and audio and compare pricing",
+        "Supports OpenAI, Anthropic and Google Vertex AI request formats with failover",
+        "Open-source skills let coding agents look up models, generate images and make videos",
+        "Prepaid pay-as-you-go in USD; only successful requests are billed"
+      ],
+      "howto": "",
+      "tags": []
+    },
+    "zh-CN": {
+      "name": "RouteMux Agent Skills",
+      "tagline": "为编程助手和生产应用提供统一的 AI 网关与开源 Agent Skills",
+      "what": [
+        "连接 Claude Code、Codex CLI、Cursor 与生产应用到多家 AI 模型",
+        "模型目录收录 150+ 个文本、图像、视频和音频模型，按协议、上下文长度和价格筛选",
+        "支持 OpenAI、Anthropic 和 Google Vertex AI 请求格式与上游故障切换",
+        "提供开源 Agent Skills，让编程助手直接查询模型、生成图片和制作视频",
+        "美元预付按量计费，仅成功请求计费，失败和超时不扣费"
+      ],
+      "howto": "",
+      "install": "https://routemux.com/skills",
+      "tags": [
+        "AI网关",
+        "LLM路由",
+        "开发工具",
+        "Agent",
+        "Skills",
+        "编程助手"
+      ]
+    }
+  },
+  "install": "https://routemux.com/skills",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [
+    "OpenAI",
+    "Anthropic",
+    "Google",
+    "Vertex",
+    "AI"
+  ],
+  "name": "RouteMux Agent Skills",
+  "needs_api_key": true,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "paid",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-routemux-agent-skills-14434",
+  "tagline": "为编程助手和生产应用提供统一的 AI 网关与开源 Agent Skills",
+  "tags": [
+    "AI网关",
+    "LLM路由",
+    "开发工具",
+    "Agent",
+    "Skills",
+    "编程助手"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "连接 Claude Code、Codex CLI、Cursor 与生产应用到多家 AI 模型",
+    "模型目录收录 150+ 个文本、图像、视频和音频模型，按协议、上下文长度和价格筛选",
+    "支持 OpenAI、Anthropic 和 Google Vertex AI 请求格式与上游故障切换",
+    "提供开源 Agent Skills，让编程助手直接查询模型、生成图片和制作视频",
+    "美元预付按量计费，仅成功请求计费，失败和超时不扣费"
+  ]
+}
