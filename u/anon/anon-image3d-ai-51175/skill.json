@@ -1,0 +1,50 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "匿名开发者",
+  "category": "agent",
+  "channel": "web",
+  "contact": "",
+  "created_at": "2026-12-30T04:09:42+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "",
+  "i18n": {
+    "zh-CN": {
+      "name": "Image3D AI",
+      "tagline": "Create, refine, and animate 3D models with multiple AI engines in one place.",
+      "what": null,
+      "howto": "",
+      "tags": null
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [],
+  "name": "Image3D AI",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "free",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-image3d-ai-51175",
+  "tagline": "Create, refine, and animate 3D models with multiple AI engines in one place.",
+  "tags": null,
+  "version": "1.0.0",
+  "what": null
+}
