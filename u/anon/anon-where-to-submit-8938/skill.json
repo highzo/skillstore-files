@@ -1,0 +1,74 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "John Barrett",
+  "category": "other",
+  "channel": "web",
+  "contact": "laigu260909@163.com",
+  "created_at": "2026-12-29T15:01:58+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://wheretosubmit.org",
+  "i18n": {
+    "zh-CN": {
+      "name": "Where To Submit",
+      "tagline": "人工核验的 1800+ 外链与发布目录导航，含 DR、流量、价格与 AI 自动填表",
+      "what": [
+        "人工核验的 1800+ 外链站点目录，面向独立开发者和 SaaS 创始人",
+        "收录 1000+ 发布平台、创业与 AI 工具目录、评测站，以及 840+ 域名下 1200+ 仍开放评论的博客页",
+        "每条标注 DR、月流量、价格与表单类型，死站手工清理",
+        "内置 AI 自动填表 MCP 服务与开源技能、博客评论技能、提交追踪和 Chrome 插件"
+      ],
+      "howto": "",
+      "tags": [
+        "外链目录",
+        "发布平台",
+        "SEO",
+        "独立开发者",
+        "AI工具"
+      ]
+    }
+  },
+  "install": "",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [],
+  "name": "Where To Submit",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [
+    "Web"
+  ],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "free",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-where-to-submit-8938",
+  "tagline": "人工核验的 1800+ 外链与发布目录导航，含 DR、流量、价格与 AI 自动填表",
+  "tags": [
+    "外链目录",
+    "发布平台",
+    "SEO",
+    "独立开发者",
+    "AI工具"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "人工核验的 1800+ 外链站点目录，面向独立开发者和 SaaS 创始人",
+    "收录 1000+ 发布平台、创业与 AI 工具目录、评测站，以及 840+ 域名下 1200+ 仍开放评论的博客页",
+    "每条标注 DR、月流量、价格与表单类型，死站手工清理",
+    "内置 AI 自动填表 MCP 服务与开源技能、博客评论技能、提交追踪和 Chrome 插件"
+  ]
+}
