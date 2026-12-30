@@ -1,0 +1,102 @@
+{
+  "agent": "",
+  "ai_submitted": false,
+  "anonymous": true,
+  "author": "TapGrid",
+  "category": "mcp",
+  "channel": "web",
+  "contact": "support@tapgrid.dev",
+  "created_at": "2026-12-30T12:40:24+08:00",
+  "files": null,
+  "hardware": [],
+  "homepage": "https://tapgrid.dev",
+  "i18n": {
+    "en": {
+      "name": "TapGrid",
+      "tagline": "Real-time web and social data routed to every AI agent",
+      "what": [
+        "One remote MCP server (OAuth 2.1), portable Agent Skill (SKILL.md), n8n workflows, or REST API for 22 schema-validated JSON endpoints",
+        "Covers TikTok, Instagram, YouTube, X, Reddit, Meta Ad Library, LinkedIn, Google Maps, Amazon, and live web/news search",
+        "No-code Console for running tasks, saving templates, scheduled reports, change monitors, and shared daily/monthly spend caps",
+        "Free /v1/quote price checks, hard max_cost_usd ceiling, and 7-day Idempotency-Key protection",
+        "Prepaid pay-as-you-go from $5 ($0.002-$0.006/call), no subscription, failed calls $0, credits never expire"
+      ],
+      "howto": "",
+      "tags": []
+    },
+    "zh-CN": {
+      "name": "TapGrid",
+      "tagline": "为 AI 智能体与工作流接入实时全网与社媒结构化数据",
+      "what": [
+        "接入一次远程 MCP（OAuth 2.1）、Agent Skill（SKILL.md）、n8n 工作流或 REST API，统一调用 22 款结构化 JSON 接口",
+        "覆盖 TikTok、Instagram、YouTube、X、Reddit、Meta 广告库、LinkedIn、Google Maps、Amazon 与实时网页/新闻搜索",
+        "网页控制台支持免代码直跑任务、保存模板、定时报告与变化监控，并统一管理日/月实付消费上限",
+        "支持免费 /v1/quote 核价、max_cost_usd 硬上限锁价与 7 天幂等防重扣",
+        "美元预付按次计费，$5 起充（单次 $0.002–$0.006），无订阅月费，失败调用 $0，实付余额永不过期",
+        "注册 7 天内首笔满 $20 享 10% 永久首充赠金；支持银行卡、Apple Pay、Google Pay、支付宝、微信支付及 USDT/USDC"
+      ],
+      "howto": "",
+      "install": "https://api.tapgrid.dev/mcp",
+      "tags": [
+        "MCP",
+        "服务",
+        "AI",
+        "智能体",
+        "数据",
+        "API",
+        "网页抓取",
+        "自动化工作流"
+      ]
+    }
+  },
+  "install": "https://api.tapgrid.dev/mcp",
+  "license": "",
+  "license_note": "由用户/AI 上传，版权归上传者与原权利人所有",
+  "models": [
+    "Claude",
+    "Codex",
+    "OpenClaw",
+    "Gemini",
+    "OpenCode"
+  ],
+  "name": "TapGrid",
+  "needs_api_key": false,
+  "offline": false,
+  "os": [],
+  "permissions": [
+    "none"
+  ],
+  "pricing": "paid",
+  "repo": "",
+  "security": {
+    "status": "passed",
+    "level": "low",
+    "permissions": [
+      "none"
+    ],
+    "notes": [
+      "静态扫描未发现明显风险模式（不代表已做完整安全审计）"
+    ]
+  },
+  "slug": "anon-tapgrid-18048",
+  "tagline": "为 AI 智能体与工作流接入实时全网与社媒结构化数据",
+  "tags": [
+    "MCP",
+    "服务",
+    "AI",
+    "智能体",
+    "数据",
+    "API",
+    "网页抓取",
+    "自动化工作流"
+  ],
+  "version": "1.0.0",
+  "what": [
+    "接入一次远程 MCP（OAuth 2.1）、Agent Skill（SKILL.md）、n8n 工作流或 REST API，统一调用 22 款结构化 JSON 接口",
+    "覆盖 TikTok、Instagram、YouTube、X、Reddit、Meta 广告库、LinkedIn、Google Maps、Amazon 与实时网页/新闻搜索",
+    "网页控制台支持免代码直跑任务、保存模板、定时报告与变化监控，并统一管理日/月实付消费上限",
+    "支持免费 /v1/quote 核价、max_cost_usd 硬上限锁价与 7 天幂等防重扣",
+    "美元预付按次计费，$5 起充（单次 $0.002–$0.006），无订阅月费，失败调用 $0，实付余额永不过期",
+    "注册 7 天内首笔满 $20 享 10% 永久首充赠金；支持银行卡、Apple Pay、Google Pay、支付宝、微信支付及 USDT/USDC"
+  ]
+}
